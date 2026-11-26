@@ -26,22 +26,34 @@ nav{font-size:15px;margin-bottom:24px}nav a{color:var(--accent);margin-right:16p
 .check h2{font-size:24px;margin:0 0 8px}.check h3{font-size:18px;margin:14px 0 2px}.check p{margin:0}
 .check .yes{margin-top:14px}
 a{color:var(--accent)}
+.study{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px 24px;margin:8px 0 32px;text-align:center}
+.study h2{font-size:28px;margin:0 0 6px}.study .lead{max-width:680px;margin:0 auto 18px}
+.study ul{list-style:none;padding:0;margin:0 auto 22px;max-width:640px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.study li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.videos{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
+.videos figure{margin:0;width:min(300px,100%)}
+.videos video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;display:block}
+.videos figcaption{font-size:15px;margin-top:8px;color:var(--muted)}
 @media (max-width:720px){.feature,.feature:nth-of-type(even){flex-direction:column}.feature img{width:100%}}
 </style></head>
-<body><main><nav><a href="index.html">Start</a><a href="privacy.html">Privacy Policy</a></nav>
+<body><main><nav><a href="index.html">Start</a><a href="#study">Study &amp; sim prep</a><a href="#does-it-work">Does it work for me?</a><a href="privacy.html">Privacy Policy</a></nav>
 <div class="hero"><img src="images/app-icon.png" alt="EICAS Ref app icon">
-<h1>EICAS Ref</h1><p class="sub">Your manuals, cross-referenced</p>
+<h1>EICAS Ref</h1><p class="sub">FCOM, QRH &amp; MEL in one search</p>
 <p>Everything your own manuals say about an EICAS message, on one page: the QRH checklist with landing flaps and speed, MEL dispatch conditions, CDL items, PI-QRH performance, the FCOM system description and FCTM guidance. Cross-referenced and offline on Mac, iPad and iPhone.</p><p class="muted">Designed for Boeing EICAS aircraft: 747, 757, 767, 777 and 787. Tested with 757, 767 and 777 manuals so far.</p>
 <p class="muted">Mac · iPad · iPhone</p>
 <p class="store"><a href="https://apps.apple.com/app/id6823071619"><img src="images/app-store-badge.svg" alt="Download on the App Store"></a></p></div>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/O_ZM6ygpNvo?rel=0"
-title="EICAS Ref promo video" allow="encrypted-media; picture-in-picture; fullscreen"
-allowfullscreen loading="lazy"></iframe>
-<p class="muted"><a href="https://youtube.com/shorts/O_ZM6ygpNvo">Watch on YouTube</a></p></div>
+<section class="study" id="study"><h2>Study smarter for your next sim</h2>
+<p class="lead">Recurrent sim next week? Upgrade or type rating coming up? Instead of juggling the QRH, FCTM, FCOM, performance, MEL and CDL one manual at a time, search the EICAS message once and review everything on one page, from your own manuals. Then add your own notes: briefing points, traps and technique.</p>
+<ul><li>Recurrent simulator</li><li>Command upgrade</li><li>Type rating</li><li>Line check</li><li>Your own notes on every message</li></ul>
+<div class="videos">
+<figure><video controls playsinline preload="none" poster="images/poster-study.jpg"><source src="videos/study-smarter.mp4" type="video/mp4"></video><figcaption>Study smarter with EICAS Ref (33 s)</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="images/poster-why.jpg"><source src="videos/why-i-built-eicas-ref.mp4" type="video/mp4"></video><figcaption>Why I built EICAS Ref (40 s)</figcaption></figure>
+</div>
+<p class="muted" style="font-size:14px;margin:16px 0 0">Pilot illustrations and voiceover made with AI. The app and its screens are real. Full app tour: <a href="https://youtube.com/shorts/O_ZM6ygpNvo">watch on YouTube</a>.</p></section>
 <section class="check" id="does-it-work"><h2>Does it work for me?</h2><h3>Can you save your manuals as PDF files?</h3><p>Your FCOM, QRH and MEL (and your CDL / DDG and FCTM, if you have them), downloaded from your company&#x27;s document portal or given to you as files. If your airline only lets you read the manuals inside its document app, without saving them, EICAS Ref cannot import them.</p><h3>Can you install App Store apps?</h3><p>On an iPad, iPhone or Mac. If your company iPad does not allow it, EICAS Ref works just as well on your own iPad, iPhone or Mac.</p><p class="yes">If both answers are yes, EICAS Ref works for you, for any Boeing EICAS aircraft: the 747, 757, 767, 777 and 787. Not sure? Email <a href="mailto:EicasRef@gmail.com">EicasRef@gmail.com</a> before you buy.</p></section>
 <section class="feature"><img src="images/01-main.jpg" alt="Every EICAS message, one search"><div><h2>Every EICAS message, one search</h2><p>Search by EICAS message, MEL or CDL number, or checklist title. Favorites and recently opened items stay one tap away.</p></div></section>
 <section class="feature text"><div><h2>New in 1.1.2: two aircraft types</h2><p>Fly the 757 and 767, or the 777 and 787? Keep a separate library for each type, with its own favorites and notes, and switch between them on the main page.</p></div></section>
-<section class="feature text"><div><h2>New in 1.1.2: My Note</h2><p>Add your own tips, traps and reminders to any EICAS message. Your note stays on your device and is marked in green, so it is never mistaken for your manuals.</p></div></section>
+<section class="feature text"><div><h2>New in 1.1.2: My Note</h2><p>Make the app your study notebook. Add your own briefing points, traps, technique and reminders to any EICAS message, right next to everything from your manuals. Your note stays on your device and is marked in green, so it is never mistaken for your manuals.</p></div></section>
 <section class="feature"><img src="images/02-hyd-press.jpg" alt="Each message with its QRH and MEL"><div><h2>Each message with its QRH and MEL</h2><p>Condition, objective, notes, cautions and warnings from your QRH, with the landing flaps and speed and the linked MEL items on the same page. A jump bar takes you to the QRH, MEL, Performance, FCTM or FCOM section.</p></div></section>
 <section class="feature"><img src="images/03-hyd-qrh-checklist.jpg" alt="The non-normal checklist from your own QRH"><div><h2>The non-normal checklist from your own QRH</h2><p>Open the checklist straight from the message. It is cut from your QRH from its heading to its end marker, across every page it runs to.</p></div></section>
 <section class="feature"><img src="images/04-hyd-references.jpg" alt="Performance and FCOM, linked to the message"><div><h2>Performance and FCOM, linked to the message</h2><p>PI-QRH tables, one tap from the message, and the FCOM system description, opened at the matching topic. MEL and CDL items with a performance penalty, requirement or restriction are flagged: they may have to be included in the OPT performance calculation.</p></div></section>
@@ -62,5 +74,5 @@ allowfullscreen loading="lazy"></iframe>
 <h2>Refunds</h2><p>Purchases are handled by Apple. To request a refund, go to <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a></p>
 <h2>Contact</h2><p>Questions, problems or ideas: <a href="mailto:EicasRef@gmail.com">EicasRef@gmail.com</a>. In the app, “Report a problem” on an EICAS message fills in the app version and message for you. Thank you for every report: it makes the app better for every pilot.</p>
 <h2>Important</h2><p>EICAS Ref is an independent study and reference tool. It is not an approved operational document, and it is not affiliated with or endorsed by Boeing or any airline. Always use your company&#x27;s current approved manuals.</p></div>
-<p class="muted" style="margin-top:24px">Screens show fictional sample manuals.</p>
+<p class="muted" style="margin-top:24px">Screens show fictional sample manuals, except the My Note example in the study video.</p>
 </main></body></html>
